@@ -2,7 +2,7 @@
 
 # Sally
 
-Human-driven AI-augmented SDLC powered by Graph RAG
+Human-driven AI-augmented SDLC powered by code graph
 
 ## What is Sally
 
@@ -32,7 +32,7 @@ This is where I introduced an approach similar to Sally.
 
 Then another problem appeared. AI coding tools were becoming more expensive to use at scale, and one of the main reasons was context. Agents had to repeatedly search a huge codebase to understand how things worked and where changes belonged.
 
-That is what led me to Graph RAG. The idea was to build a searchable representation of the codebase and its relationships and make that knowledge available to agents, instead of having them repeatedly rediscover the same context.
+That is what led me to the code graph. The idea was to build a searchable representation of the codebase and its relationships and make that knowledge available to agents, instead of having them repeatedly rediscover the same context.
 
 ## Why “Sally”
 
@@ -62,9 +62,9 @@ See [Lifecycle](docs/lifecycle.md) for more info.
 
 ![Lifecycle](/assets/lifecycle.jpg)
 
-## Graph RAG
+## Code graph
 
-Sally uses Graph RAG to give agents structured knowledge about the target project without requiring them to repeatedly search the codebase.
+Sally uses a code graph to give agents structured knowledge about the target project without requiring them to repeatedly search the codebase.
 
 Language-specific ingestion pipelines analyze the source project and produce a common, technology-independent graph representation.
 
@@ -79,7 +79,7 @@ The source project remains the source of truth. The Neo4j graph is disposable de
 ## Documentation
 
 - [Lifecycle](docs/lifecycle.md)
-- [Sally Graph RAG](graph-rag/README.md)
+- [Code graph](graph-rag/README.md)
 - [.NET ingestion](graph-rag/ingestion/dotnet/README.md)
 - [GitHub quickstart guide](docs/github-quickstart-guide.md)
 - [Architecture decision records](/docs/adr/README.md)
@@ -88,8 +88,8 @@ The source project remains the source of truth. The Neo4j graph is disposable de
 
 Sally's evolutionary steps.
 
-- Neutralize the serialized Graph RAG format identifier.
+- Neutralize the serialized code graph format identifier.
+- Put an MCP server in front of Neo4j
 - Add Markdown ingestion for ADRs and other project documentation.
 - Connect knowledge across sources in the unified graph.
-- Evolve Graph RAG from local access to a centralized service/API.
 
