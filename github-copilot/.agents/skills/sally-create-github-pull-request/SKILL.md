@@ -32,7 +32,7 @@ Use a concise imperative description of the implementation for both the commit m
 
 Run or verify the relevant tests and checks before creating the pull request.
 
-Use the [pull request template](../../../templates/pull-request.md) for the pull request body.
+Use the [pull request template](../../../../templates/pull-request.md) for the pull request body.
 
 Describe the implemented change and relevant validation based on the actual implementation. Do not claim tests or checks that were not performed.
 
